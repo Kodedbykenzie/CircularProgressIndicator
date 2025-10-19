@@ -1,107 +1,106 @@
-# 🟣🔵 Flutter CircularProgressIndicator Demo
+# 🟣🔵 Flutter Circular Progress Indicator Demo
 
-A Flutter project demonstrating the **CircularProgressIndicator** — a Material Design widget used to visually represent the progress of a task or indicate that the app is busy.
-
----
-
-## 🧩 Widget Overview
-
-The `CircularProgressIndicator` provides visual feedback during long or background operations.
-It can show progress that is either **unknown** (spinning indefinitely) or **measurable** (filling gradually).
+This Flutter project showcases the **CircularProgressIndicator** widget a simple yet powerful way to show users that something is happening in the background, like loading data or completing a task.
 
 ---
 
-## ⚙️ Key Attributes
+## 🧩 What This Widget Does
 
-| Attribute           | Description                                                                                                                                           | Example                                                 |
-| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| **value**           | A `double` between `0.0` and `1.0` representing how much of the task is complete. When `null`, the indicator spins indefinitely (indeterminate mode). | `value: 0.7`                                            |
-| **backgroundColor** | Sets the color of the circular track behind the progress indicator.                                                                                   | `backgroundColor: Colors.purple[100]`                   |
-| **valueColor**      | Defines the color or animation for the moving progress segment.                                                                                       | `valueColor: AlwaysStoppedAnimation(Colors.deepPurple)` |
+`CircularProgressIndicator` helps give **visual feedback** during operations that take time.
+It comes in two styles:
 
----
+* **Indeterminate:** Spins continuously when progress is unknown.
+* **Determinate:** Gradually fills when progress can be measured.
 
-## ✨ Demonstrated Modes
-
-### 🌀 Indeterminate Mode — Spinner
-
-Used when the duration or completion of the task is **unknown**, such as fetching data from a network.
-The spinner rotates endlessly until the task completes.
-
-**Features:**
-
-* Infinite spinning animation
-* **Color:** Bright Royal Blue `#2196F3`
-* Used to indicate background work or waiting state
-
-**Screenshot Placeholder:**
-
-< ![Indeterminate Spinner](assets/screenshots/first.png)
+![Indeterminate Spinner](assets/screenshots/first.png)
 
 ---
 
-### ⭕ Determinate Mode — Progress Gauge
+## ⚙️ Key Properties
 
-Used when the duration or completion percentage of a task is **known**, such as uploading a file or downloading data.
-The circular progress fills up from 0% to 100% based on a set value.
-
-**Features:**
-
-* Fills progressively
-* **Color:** Deep Violet / Indigo `#673AB7`
-* **Track:** Light Lavender / Periwinkle `#E1BEE7`
-* Displays the progress percentage below the circle
-
-**Screenshot Placeholder:**
-
-<![Determinate Gauge](assets/screenshots/simulator_screenshot_28B961B4-21E8-4427-9E99-DE5F196E4699.png) 
+| Property            | Description                                                                                                             | Example                                                 |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| **value**           | A number between `0.0` and `1.0` that indicates progress. If left `null`, it becomes indeterminate and spins endlessly. | `value: 0.5`                                            |
+| **backgroundColor** | Sets the color of the circular track behind the moving progress.                                                        | `backgroundColor: Colors.purple[100]`                   |
+| **valueColor**      | Defines the color (or animation) of the progress indicator itself.                                                      | `valueColor: AlwaysStoppedAnimation(Colors.deepPurple)` |
 
 ---
 
+## ✨ Types of Indicators
 
-## 🚀 How to Run the Project
+### 🌀 Indeterminate — Continuous Spinner
 
-1. **Clone the repository:**
+When the system doesn’t know how long an operation will take (like loading from a server), this mode gives a visual signal that something’s in progress.
+
+**Highlights:**
+
+* Spins infinitely
+* Bright blue accent (`#2196F3`)
+* Common for async or loading states
+
+![Indeterminate Spinner](assets/screenshots/spinner.png)
+
+---
+
+### ⭕ Determinate — Controlled Progress
+
+If you know the progress (e.g., a file download), the **determinate mode** shows completion in percentages.
+The circle gradually fills until the process is done.
+
+**Highlights:**
+
+* Smooth, progressive fill animation
+* Deep indigo progress (`#673AB7`) with a soft lavender track (`#E1BEE7`)
+* Optionally, a percentage label can be added
+
+![Determinate Gauge](assets/screenshots/simulator_screenshot_28B961B4-21E8-4427-9E99-DE5F196E4699.png)
+
+---
+
+## 🚀 How to Run the App
+
+1. **Clone this repo:**
 
    ```bash
    git clone https://github.com/Kodedbykenzie/CircularProgressIndicator.git
    cd CircularProgressIndicator
    ```
 
-2. **Get the dependencies:**
+2. **Install dependencies:**
 
    ```bash
    flutter pub get
    ```
 
-3. **Run the app:**
+3. **Run it:**
 
    ```bash
    flutter run
    ```
 
-Make sure you have the Flutter SDK installed and an emulator or device connected.
+Make sure you’ve installed Flutter SDK and have a connected emulator or physical device.
 
 ---
 
-## 💡 Summary
+## 💡 What You’ll Learn
 
-This demo highlights:
-
-* The difference between **determinate** and **indeterminate** indicators
-* How to customize the widget’s **color and background**
-* The role of loading indicators in providing **user feedback and trust**
-
-
-
-## 📘 Reference
-
-* [Flutter Docs: CircularProgressIndicator](https://api.flutter.dev/flutter/material/CircularProgressIndicator-class.html)
-* [Material Design Guidelines](https://m3.material.io/components/progress-indicators/overview)
+* Difference between **determinate** and **indeterminate** indicators
+* How to **customize colors and track backgrounds**
+* Why progress indicators are vital for **user experience and trust**
 
 ---
 
-## 🟣 Project By
+## 📘 Helpful Resources
 
-* [KodedbyKenzie 💜](https://github.com/Kodedbykenzie)
-Showcasing Flutter widgets with clean, modern UI.
+* [Flutter CircularProgressIndicator Docs](https://api.flutter.dev/flutter/material/CircularProgressIndicator-class.html)
+* [Material Design Progress Guidelines](https://m3.material.io/components/progress-indicators/overview)
+
+---
+
+## 🟣 Author
+
+**[KodedbyKenzie 💜](https://github.com/Kodedbykenzie)**
+A simple Flutter project built to explore Material Design widgets and create clean, intuitive UIs.
+
+---
+
