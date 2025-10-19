@@ -82,14 +82,6 @@ Make sure you’ve installed Flutter SDK and have a connected emulator or physic
 
 ---
 
-## 💡 What You’ll Learn
-
-* Difference between **determinate** and **indeterminate** indicators
-* How to **customize colors and track backgrounds**
-* Why progress indicators are vital for **user experience and trust**
-
----
-
 ## 📘 Helpful Resources
 
 * [Flutter CircularProgressIndicator Docs](https://api.flutter.dev/flutter/material/CircularProgressIndicator-class.html)
